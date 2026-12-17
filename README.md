@@ -17,4 +17,36 @@ A team academic project for **CSCI 4330 – Networking Concept and Practices** (
 * **Group Members:** Danish Haikal Bin Mohammad, Aiman Kamil Bin Zainuddin, Muhammad Thaqif Bin Ghulam Hussain, Muhammad Afnan Hariz Bin Abdul Kahar, Nur Faqihah Mastura Binti Ismail, Ahmad Fahmi Bin Mohd Zaki, Wan Hasanul Rifqi Bin Wan Hishamudin
 * **Lecturer:** Dr. Zainab Senan Mahmod Attar Bashi
 
+## 🖼️ Topologies & Physical Rack Design
+
+1. ![Cisco Logical Topology](images/cisco-logical-topology.png)
+   - Enterprise logical network topology showing core/distribution switching, routing, VLAN segmentation, and departmental zones for WealthWise Investment Company.
+
+2. ![GNS3 Logical Topology](images/gns3-logical-topology.png)
+   - Simulated logical topology in GNS3 mapping routing and inter-zone connectivity alongside practical implementation notes.
+
+3. ![Physical Floor Layout](images/physical-floor-layout.png)
+   - Facility floor plan illustrating the Main Wiring Closet, Server Room, DMZ Server Room, and departmental areas across the office layout.
+
+4. ![Main Wiring Closet Rack](images/main-wiring-closet-rack.png)
+   - Physical rack layout for the Main Wiring Closet showing core switches, routers, firewall/gateway appliances, and structured cabling runs.
+
+5. ![Marketing Department Rack](images/marketing-rack-sample.png)
+   - Physical rack and workstation/device layout for the Marketing department, covering local switching, cabling, and end-user/VoIP equipment.
+
+6. ![Administration Rack](images/administration-rack-sample.png)
+   - Physical rack and device layout for the Administration department, showing switch placement, port connections, and office endpoints.
+
+7. ![Human Resources Rack](images/hr-rack-sample.png)
+   - Physical rack and equipment layout for the Human Resources department, organizing departmental switch ports and connected devices.
+
+8. ![Finance Department Rack](images/finance-rack-sample.png)
+   - Physical rack and endpoint layout for the Finance department, mapping local access connections and hardware arrangement.
+
+9. ![ICT Department Rack](images/ict-rack-sample.png)
+   - Physical rack and workstation layout for the ICT department, illustrating switch connections and local equipment placement.
+
+10. ![Server Room and DMZ Racks](images/server-and-dmz-racks.png)
+    - Physical rack views for the Server Room and DMZ Server Room, highlighting server placement, rack organization, and network segregation.
+
 > **Note:** Sample credentials and raw VM images are excluded from this repository.
